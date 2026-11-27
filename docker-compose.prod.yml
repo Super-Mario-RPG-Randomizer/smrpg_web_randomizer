@@ -18,7 +18,7 @@ services:
       db:
         condition: service_healthy
   db:
-    image: postgres:18
+    image: pgautoupgrade/pgautoupgrade:19-debian
     restart: always
     volumes:
       - postgres_data:/var/lib/postgresql/

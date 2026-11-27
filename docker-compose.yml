@@ -13,7 +13,7 @@ services:
       db:
         condition: service_healthy
   db:
-    image: postgres:18
+    image: pgautoupgrade/pgautoupgrade:19-debian
     volumes:
       - postgres_data:/var/lib/postgresql/
       - /etc/localtime:/etc/localtime:ro
