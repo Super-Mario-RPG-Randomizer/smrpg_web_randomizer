@@ -17,7 +17,7 @@ services:
       cache:
         condition: service_started
   db:
-    image: postgres:18
+    image: pgautoupgrade/pgautoupgrade:19-debian
     volumes:
       - postgres_data:/var/lib/postgresql/
       - /etc/localtime:/etc/localtime:ro
@@ -29,7 +29,7 @@ services:
       timeout: 5s
       retries: 5
   cache:
-    image: redis:8.10
+    image: redis:8.12
     ports:
       - "6379:6379"
 
